@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>
+        Trabajo Infantil en Cuenca
+    </title>
+
+    <link rel="stylesheet" href="inicio.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+
+    <script src="https://kit.fontawesome.com/7a4b62b0a4.js"
+        crossorigin="anonymous"></script>
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header class="header">
+
+        <div class="logo">
+            INFANCIA DIGNA
+        </div>
+
+        <nav id="menu">
+
+            <a href="#inicio">Inicio</a>
+            <a href="#problema">Problema</a>
+            <a href="#estadisticas">Estadísticas</a>
+            <a href="#frases">Reflexión</a>
+            <a href="#contacto">Contacto</a>
+
+        </nav>
+
+        <div class="menu-icon" onclick="toggleMenu()">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+    </header>
+
+    <!-- HERO -->
+
+    <section class="hero" id="inicio">
+
+        <div class="overlay">
+
+            <h1>
+                El trabajo infantil sigue afectando a miles de niños en Cuenca, Ecuador
+            </h1>
+
+            <p>
+                “La infancia no se trabaja, se protege.”
+            </p>
+
+            <button onclick="scrollInfo()">
+                Conocer Más
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- INFORMACION -->
+
+    <section class="info" id="problema">
+
+        <div class="texto">
+
+            <span class="tag">
+                REALIDAD SOCIAL
+            </span>
+
+            <h2>
+                Una problemática que afecta el futuro de miles de niños
+            </h2>
+
+            <p>
+                El trabajo infantil en Cuenca continúa siendo una realidad presente
+                en mercados, calles, reciclaje y agricultura.
+            </p>
+
+            <p>
+                Muchos niños trabajan debido a la pobreza, desigualdad social
+                y falta de oportunidades económicas.
+            </p>
+
+            <p>
+                Esta problemática afecta directamente:
+            </p>
+
+            <ul>
+                <li>La educación</li>
+                <li>La salud física</li>
+                <li>La salud emocional</li>
+                <li>La recreación</li>
+                <li>El desarrollo integral</li>
+            </ul>
+
+        </div>
+
+        <div class="imagen">
+
+            <img src="https://www.elcomercio.com/wp-content/uploads/2022/08/El-Comercio_23082022_PAG006_BLO01_photo03-scaled-e1661265290808-700x392.jpg"
+                alt="Trabajo infantil">
+
+        </div>
+
+    </section>
+
+    <!-- REALIDAD -->
+
+    <section class="realidad">
+
+        <div class="realidad-img">
+
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRg3tJee1-8KQwyrBnjT5VLgyQ79cLXJHaOiw&s"
+                alt="Niños trabajadores">
+
+        </div>
+
+        <div class="realidad-texto">
+
+            <span class="mini-tag">
+                CUENCA - ECUADOR
+            </span>
+
+            <h2>
+                El trabajo infantil vulnera derechos fundamentales
+            </h2>
+
+            <p>
+                Muchos menores dejan de asistir regularmente a clases debido
+                al trabajo informal y las responsabilidades económicas.
+            </p>
+
+            <p>
+                El cansancio físico y emocional afecta su rendimiento escolar,
+                reduciendo sus oportunidades futuras.
+            </p>
+
+            <p>
+                Las organizaciones sociales buscan reducir esta problemática
+                mediante campañas educativas y programas de protección.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- EDUCACION -->
+
+    <section class="educacion">
+
+        <div class="educacion-texto">
+
+            <span class="mini-tag">
+                EDUCACIÓN
+            </span>
+
+            <h2>
+                La educación es la mejor herramienta contra el trabajo infantil
+            </h2>
+
+            <p>
+                Garantizar acceso a educación de calidad ayuda a reducir
+                el abandono escolar y mejorar las oportunidades de vida.
+            </p>
+
+            <p>
+                Los niños necesitan tiempo para aprender, jugar y desarrollarse
+                plenamente.
+            </p>
+
+            <p>
+                La protección infantil requiere la participación de familias,
+                instituciones educativas y empresas responsables.
+            </p>
+
+        </div>
+
+        <div class="educacion-img">
+
+            <img src="https://www.quitoinforma.gob.ec/wp-content/uploads/2021/06/ETI-CAROLLO-1-800x445.jpg"
+                alt="Educación">
+
+        </div>
+
+    </section>
+
+    <!-- ESTADISTICAS -->
+
+    <section class="estadisticas" id="estadisticas">
+
+        <h2>
+            Estadísticas y Datos
+        </h2>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <i class="fa-solid fa-child"></i>
+
+                <h3 class="contador"
+                    data-target="00">
+                    0
+                </h3>
+
+                <p>
+                    Niños en situación de trabajo infantil en Ecuador
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-school"></i>
+
+                <h3 class="contador"
+                    data-target="00">
+                    0
+                </h3>
+
+                <p>
+                    % de menores trabajan desde edades tempranas
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-book"></i>
+
+                <h3 class="contador"
+                    data-target="00">
+                    0
+                </h3>
+
+                <p>
+                    . % presentan dificultades educativas
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FRASES -->
+
+    <section class="frases"
+        id="frases">
+
+        <div class="frase">
+            “Cada niño merece educación, protección y oportunidades.”
+        </div>
+
+        <div class="frase">
+            “La infancia debe vivirse, no trabajarse.”
+        </div>
+
+        <div class="frase">
+            “Un niño educado es un futuro más justo.”
+        </div>
+
+    </section>
+
+    <!-- TESTIMONIO -->
+
+    <section class="testimonio">
+
+        <div class="testimonio-card">
+
+            <h2>
+                Reflexión Social
+            </h2>
+
+            <p>
+                “Combatir el trabajo infantil requiere conciencia social,
+                educación y compromiso colectivo.”
+            </p>
+
+            <span>
+                — Proyecto Piensa Sudamericano
+            </span>
+
+        </div>
+
+    </section>
+
+    <!-- EMPRESAS -->
+
+    <section class="empresas">
+
+        <div class="empresa-texto">
+
+            <h2>
+                Compromiso Empresarial
+            </h2>
+
+            <p>
+                Las empresas pueden contribuir mediante políticas responsables,
+                apoyo educativo y supervisión ética.
+            </p>
+
+            <ul>
+
+                <li>✔ Protección de derechos infantiles</li>
+                <li>✔ Programas educativos</li>
+                <li>✔ Becas estudiantiles</li>
+                <li>✔ Supervisión responsable</li>
+
+            </ul>
+
+            <button onclick="irJuego()">
+                Ir al Quiz Interactivo
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- CONTACTO -->
+
+    <section class="contacto"
+        id="contacto">
+
+        <h2>
+            Contacto
+        </h2>
+<p>
+    Email:
+</p>
+        <p>
+             Epbarreto@sudamericano.edu.ec                                
+        </p>
+<p>
+                   Asvillacis@sudamericano.edu.ec
+</p>
+<p>
+                  Eglopez@sudamericano.edu.ec
+</p>
+        <p>
+            Teléfono: +593 94532242
+        </p>
+
+        <div class="redes">
+
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-x-twitter"></i>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            Proyecto Piensa | Trabajo Infantil en Cuenca - Ecuador
+        </p>
+
+    </footer>
+
+    <script src="inicio.js"></script>
+
+</body>
+
+</html>

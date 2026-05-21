@@ -1,0 +1,525 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f8fafc;
+    color:#1e293b;
+}
+
+/* NAVBAR */
+
+.header{
+    position:fixed;
+    width:100%;
+    top:0;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+    background:white;
+    z-index:1000;
+    box-shadow:0 2px 10px rgba(0,0,0,0.08);
+}
+
+.logo{
+    font-size:24px;
+    font-weight:700;
+    color:#0f766e;
+}
+
+nav a{
+    margin-left:30px;
+    text-decoration:none;
+    color:#334155;
+    font-weight:500;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#0f766e;
+}
+
+/* HERO */
+
+.hero{
+    height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+    url('https://images.unsplash.com/photo-1509099836639-18ba1795216d?q=80&w=1400&auto=format&fit=crop');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.overlay h1{
+    color:white;
+    font-size:60px;
+    max-width:900px;
+    margin:auto;
+}
+
+.overlay p{
+    color:#e2e8f0;
+    font-size:22px;
+    margin-top:20px;
+}
+
+.overlay button{
+    margin-top:30px;
+    padding:15px 35px;
+    border:none;
+    background:#0f766e;
+    color:white;
+    font-size:16px;
+    border-radius:8px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.overlay button:hover{
+    transform:scale(1.05);
+}
+
+/* INFO */
+
+.info{
+    display:flex;
+    gap:60px;
+    padding:100px 80px;
+    align-items:center;
+}
+
+.texto{
+    flex:1;
+}
+
+.tag{
+    border:1px solid #0f766e;
+    padding:8px 15px;
+    display:inline-block;
+    margin-bottom:20px;
+    color:#0f766e;
+}
+
+.texto h2{
+    font-size:45px;
+    margin-bottom:25px;
+}
+
+.texto p{
+    margin-bottom:20px;
+    line-height:1.8;
+}
+
+.texto ul{
+    margin-left:20px;
+    line-height:2;
+}
+
+.imagen{
+    flex:1;
+}
+
+.imagen img{
+    width:100%;
+    border-radius:15px;
+}
+
+/* ESTADISTICAS */
+
+.estadisticas{
+    background:#0f172a;
+    color:white;
+    padding:100px 60px;
+    text-align:center;
+}
+
+.estadisticas h2{
+    font-size:45px;
+    margin-bottom:60px;
+}
+
+.cards{
+    display:flex;
+    gap:30px;
+}
+
+.card{
+    background:#1e293b;
+    padding:40px;
+    border-radius:15px;
+    flex:1;
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card i{
+    font-size:50px;
+    margin-bottom:20px;
+    color:#14b8a6;
+}
+
+.card h3{
+    font-size:40px;
+    margin-bottom:15px;
+}
+
+/* FRASES */
+
+.frases{
+    padding:100px 60px;
+    background:#e2e8f0;
+}
+
+.frase{
+    background:white;
+    padding:30px;
+    margin-bottom:25px;
+    border-left:6px solid #0f766e;
+    font-size:24px;
+    border-radius:10px;
+}
+
+/* EMPRESAS */
+
+.empresas{
+    padding:100px 80px;
+    background:white;
+}
+
+.empresa-texto h2{
+    font-size:45px;
+    margin-bottom:20px;
+}
+
+.empresa-texto p{
+    line-height:1.8;
+    margin-bottom:20px;
+}
+
+.empresa-texto ul{
+    line-height:2;
+    margin-bottom:30px;
+}
+
+.empresa-texto button{
+    padding:15px 35px;
+    border:none;
+    background:#0f766e;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.empresa-texto button:hover{
+    transform:scale(1.05);
+}
+
+/* CONTACTO */
+
+.contacto{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:80px 20px;
+}
+
+.contacto h2{
+    font-size:40px;
+    margin-bottom:20px;
+}
+
+.contacto p{
+    margin-bottom:10px;
+}
+
+.redes{
+    margin-top:20px;
+}
+
+.redes i{
+    font-size:30px;
+    margin:0 10px;
+    cursor:pointer;
+}
+
+/* FOOTER */
+
+footer{
+    background:#020617;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+    .info{
+        flex-direction:column;
+    }
+
+    .cards{
+        flex-direction:column;
+    }
+
+    .overlay h1{
+        font-size:40px;
+    }
+
+    .texto h2{
+        font-size:35px;
+    }
+
+}
+/* REALIDAD */
+
+.realidad,
+.educacion{
+display:flex;
+align-items:center;
+gap:60px;
+padding:100px 80px;
+}
+
+.realidad-img,
+.educacion-img{
+flex:1;
+}
+
+.realidad-img img,
+.educacion-img img{
+width:100%;
+border-radius:20px;
+box-shadow:0 5px 20px rgba(0,0,0,.15);
+}
+
+.realidad-texto,
+.educacion-texto{
+flex:1;
+}
+
+.mini-tag{
+display:inline-block;
+padding:8px 15px;
+border:1px solid #0f766e;
+color:#0f766e;
+margin-bottom:20px;
+font-size:14px;
+}
+
+.realidad-texto h2,
+.educacion-texto h2{
+font-size:42px;
+margin-bottom:25px;
+}
+
+.realidad-texto p,
+.educacion-texto p{
+line-height:1.9;
+margin-bottom:20px;
+}
+
+.realidad-texto ul{
+margin-left:20px;
+line-height:2;
+}
+
+/* TESTIMONIO */
+
+.testimonio{
+padding:100px 60px;
+background:#0f172a;
+display:flex;
+justify-content:center;
+}
+
+.testimonio-card{
+background:white;
+padding:50px;
+border-radius:20px;
+max-width:900px;
+text-align:center;
+box-shadow:0 5px 20px rgba(0,0,0,.2);
+}
+
+.testimonio-card h2{
+font-size:40px;
+margin-bottom:30px;
+color:#0f766e;
+}
+
+.testimonio-card p{
+font-size:24px;
+line-height:1.8;
+margin-bottom:20px;
+font-style:italic;
+}
+
+.testimonio-card span{
+color:gray;
+}
+
+/* DATOS IMPORTANTES */
+
+.datos-importantes{
+padding:100px 60px;
+background:#f8fafc;
+}
+
+.datos-importantes h2{
+text-align:center;
+font-size:45px;
+margin-bottom:60px;
+}
+
+.datos-grid{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:30px;
+}
+
+.dato{
+background:white;
+padding:40px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.08);
+transition:.4s;
+}
+
+.dato:hover{
+transform:translateY(-10px);
+}
+
+.dato h3{
+margin-bottom:20px;
+color:#0f766e;
+font-size:28px;
+}
+
+.dato p{
+line-height:1.8;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+.realidad,
+.educacion{
+flex-direction:column;
+}
+
+.datos-grid{
+grid-template-columns:1fr;
+}
+
+.realidad-texto h2,
+.educacion-texto h2{
+font-size:32px;
+}
+
+.testimonio-card p{
+font-size:20px;
+}
+
+}
+/* MENU MOBILE */
+
+.menu-icon{
+display:none;
+font-size:28px;
+cursor:pointer;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+.header{
+padding:20px;
+}
+
+nav{
+position:absolute;
+top:80px;
+left:0;
+background:white;
+width:100%;
+display:none;
+flex-direction:column;
+padding:20px;
+box-shadow:0 5px 10px rgba(0,0,0,.1);
+}
+
+nav.active{
+display:flex;
+}
+
+nav a{
+margin:15px 0;
+}
+
+.menu-icon{
+display:block;
+}
+
+.hero{
+padding:20px;
+text-align:center;
+}
+
+.overlay h1{
+font-size:38px;
+}
+
+.overlay p{
+font-size:18px;
+}
+
+.info,
+.realidad,
+.educacion{
+flex-direction:column;
+padding:60px 20px;
+}
+
+.texto h2,
+.realidad-texto h2,
+.educacion-texto h2{
+font-size:32px;
+}
+
+.cards{
+flex-direction:column;
+}
+
+.frase{
+font-size:20px;
+}
+
+.estadisticas,
+.frases,
+.empresas,
+.contacto{
+padding:60px 20px;
+}
+
+}

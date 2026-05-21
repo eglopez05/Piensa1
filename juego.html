@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quiz Trabajo Infantil</title>
+<link rel="stylesheet" href="juego.css">
+</head>
+
+<body>
+
+<header>
+
+<h1>Quiz Interactivo</h1>
+
+<p>
+Pon a prueba tus conocimientos sobre el trabajo infantil
+</p>
+
+</header>
+
+<section class="quiz-container">
+
+<div class="progreso">
+<div class="barra" id="barra"></div>
+</div>
+
+<h2 id="pregunta"></h2>
+
+<div id="opciones"></div>
+
+<button onclick="siguientePregunta()">
+Siguiente
+</button>
+
+</section>
+
+<section class="dashboard">
+
+<h2>Dashboard</h2>
+
+<div class="resultados">
+
+<div class="resultado">
+<h3 id="correctas">0</h3>
+<p>Correctas</p>
+</div>
+
+<div class="resultado">
+<h3 id="incorrectas">0</h3>
+<p>Incorrectas</p>
+</div>
+
+</div>
+
+</section>
+
+<script src="juego.js"></script>
+
+</body>
+
+</html>
